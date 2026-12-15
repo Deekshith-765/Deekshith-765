@@ -20,7 +20,7 @@ Real-time metrics + ML intrusion detection + predictive failure.
 DVC versioning → Train → MLflow registry → Deploy on K8s/HPA → Monitoring → Drift detection (PSI/KS) → Retrain
 - `mlops` `mlflow` `dvc` `kubernetes`
 
-## 🛠️ Tech Stack
+##  Tech Stack
 `Python` `FastAPI` `React` `PostgreSQL` `Pandas` `scikit-learn` `MLflow` `DVC` `Docker` `Kubernetes` `GitHub Actions` `Streamlit` `Linux` `Bash`
 
 ##  What UK HR Looks For
