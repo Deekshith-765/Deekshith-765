@@ -1,9 +1,8 @@
 # Hi, I'm Deekshith S 
 
 **Python Developer | MLOps Developer | MSc Software Systems**  
-Building Aviation Data + AI Platforms | Open to UK Graduate / Junior Roles | UK Relocation Ready
-
-##  Top Projects for UK Employers
+Building Aviation Data + AI Platforms | 
+##  Top Projects 
 
 ### 1. [Nexadata](https://github.com/Deekshith-765/Nexadata) - Aviation Data Migration Platform
 Intelligent end-to-end aviation data ingestion + validation + AI mapping into PostgreSQL.
