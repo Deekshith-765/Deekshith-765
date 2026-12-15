@@ -23,11 +23,4 @@ DVC versioning → Train → MLflow registry → Deploy on K8s/HPA → Monitorin
 ##  Tech Stack
 `Python` `FastAPI` `React` `PostgreSQL` `Pandas` `scikit-learn` `MLflow` `DVC` `Docker` `Kubernetes` `GitHub Actions` `Streamlit` `Linux` `Bash`
 
-##  What UK HR Looks For
-- Clean code, tests (`pytest`), CI green, Dockerized, README with quickstart
-- Domain focus: Aviation data quality, ATA rules, MRO tech-records
-- Security aware: no secrets in repo, env templates, validation + guardrails
-
-
-
 > MSc Software Systems | Python + MLOps | Seeking UK Aviation Tech / Data / MLOps / DevOps roles
