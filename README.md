@@ -1,9 +1,9 @@
-# Hi, I'm Deekshith S 👋
+# Hi, I'm Deekshith S 
 
 **Python Developer | MLOps Developer | MSc Software Systems**  
 Building Aviation Data + AI Platforms | Open to UK Graduate / Junior Roles | UK Relocation Ready
 
-## 🔭 Top Projects for UK Employers
+##  Top Projects for UK Employers
 
 ### 1. [Nexadata](https://github.com/Deekshith-765/Nexadata) - Aviation Data Migration Platform
 Intelligent end-to-end aviation data ingestion + validation + AI mapping into PostgreSQL.
@@ -23,15 +23,11 @@ DVC versioning → Train → MLflow registry → Deploy on K8s/HPA → Monitorin
 ## 🛠️ Tech Stack
 `Python` `FastAPI` `React` `PostgreSQL` `Pandas` `scikit-learn` `MLflow` `DVC` `Docker` `Kubernetes` `GitHub Actions` `Streamlit` `Linux` `Bash`
 
-## 📈 What UK HR Looks For
-- ✅ Clean code, tests (`pytest`), CI green, Dockerized, README with quickstart
-- ✅ Domain focus: Aviation data quality, ATA rules, MRO tech-records
-- ✅ Security aware: no secrets in repo, env templates, validation + guardrails
+##  What UK HR Looks For
+- Clean code, tests (`pytest`), CI green, Dockerized, README with quickstart
+- Domain focus: Aviation data quality, ATA rules, MRO tech-records
+- Security aware: no secrets in repo, env templates, validation + guardrails
 
-## 📫 Contact
-- GitHub: https://github.com/Deekshith-765
-- Location: Open to relocate anywhere in UK
-- Right to Work: Please contact for details
-- Pin: Check pinned repos below for best work
+
 
 > MSc Software Systems | Python + MLOps | Seeking UK Aviation Tech / Data / MLOps / DevOps roles
